@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+}
+
+#map {
+  height: 100vh;
+  width: 100vw;
+}
+
+.legend,
+leaflet-control {
+  padding: 5px;
+  font:
+    14px Helvetica,
+    sans-serif;
+  background: white;
+  line-height: 1.8em;
+  color: "#334139";
+}
