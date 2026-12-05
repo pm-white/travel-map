@@ -13,8 +13,6 @@ try {
   console.error(error.message);
 }
 
-console.log(places);
-
 const colors = {
   Residence: "#885053",
   "1 Week": "#D5573B",
@@ -37,10 +35,10 @@ for (const place of places) {
 const legend = new Control({ position: "bottomleft" });
 
 legend.onAdd = function (map) {
-  var div = new DomUtil.create("div", "legend");
-  div.innerHTML += "<h4>Legend</h4>";
-  div.innerHTML += '<i style="background: #448D40"></i><span>Forest</span><br>';
-  div.innerHTML += '<i style="background: #FFFFFF"></i><span>Ice</span><br>';
+  const div = new DomUtil.create("div", "legend");
+  for (const color in colors) {
+    div.innerHTML += `<div>${color} <i style="background: ${colors[color]}"</i></div>`;
+  }
 
   return div;
 };
